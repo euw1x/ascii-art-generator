@@ -1,6 +1,6 @@
 # ASCII Art-generátor
 
-Egyszerű C nyelvű parancssori program, amely a megadott szöveget fájlból beolvasott karakterminták alapján ASCII-grafikává alakítja.
+C nyelvű parancssori program, amely a megadott szöveget fájlból beolvasott karakterminták alapján ASCII-grafikává alakítja.
 
 A projekt az ELTE Imperatív programozás tárgyának keretében készült 2025-ben.
 
@@ -32,6 +32,17 @@ Kilépés: Linuxon és macOS-en `Ctrl+D`, Windowson `Ctrl+Z`, majd Enter.
 
 ```bash
 printf 'HELLO\n' | ./ascii-art ascii_input.txt
+```
+
+Kimenet:
+
+```text
+.__               .__    .__
+|  |__     ____   |  |   |  |     ____
+|  |  \  _/ __ \  |  |   |  |    /  _ \
+|   Y  \ \  ___/  |  |__ |  |__ (  <_> )
+|___|  /  \___  > |____/ |____/  \____/
+     \/       \/
 ```
 
 ## Fájlok
